@@ -1,0 +1,118 @@
+/* ======= Общие ======= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+/* ======= App ======= */
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.nav-bar {
+  padding: 10px 0;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.home-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.create-btn {
+  padding: 10px 25px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.create-btn:hover {
+  background-color: #f0f0f0;
+  border-color: #888;
+}
+
+.note-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.note-item {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.note-item:hover {
+  background-color: #f2f2f2;
+  border-color: #888;
+}
+
+/* ======= Notes ======= */
+.notes-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.editor-column,
+.preview-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.note-title {
+  padding: 12px 15px;
+  font-size: 25px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+.note-title:focus {
+  outline: none;
+  border-color: #888;
+}
+
+.note-textarea {
+  padding: 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: none;
+  background-color: #fff;
+  flex: 1;
+}
+.note-textarea:focus {
+  outline: none;
+  border-color: #888;
+}
+
+.preview-column {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  overflow-y: auto;
+  font-size: 18px;
+}
